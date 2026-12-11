@@ -7,6 +7,13 @@ navigate between months and check their daily schedules.
 This project was developed as part of the FE-005
 Frontend Development introductory internship assessment.
 
+## Live Demo
+
+[Open Planora Calendar](https://planora-calendar-tau.vercel.app/)
+
+The application is deployed on Vercel and is
+publicly accessible without authentication.
+
 ## Project Details
 
 - Developer: Gone Sai Prasad
